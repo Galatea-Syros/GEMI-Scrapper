@@ -81,33 +81,8 @@ def companies_to_excel(company_list, output_path="output.xlsx"):
 
 if __name__ == "__main__":
     company_list = [
-    "https: // publicity.businessportal.gr / company / 253001000",
-    "https: // publicity.businessportal.gr / company / 132429901000",
-    "https: // publicity.businessportal.gr / company / 2517401000",
-    "https: // publicity.businessportal.gr / company / 160754801000",
-    "https: // publicity.businessportal.gr / company / 4082101000",
-    "https: // publicity.businessportal.gr / company / 3824801000",
-    "https: // publicity.businessportal.gr / company / 6857301000",
-    "https: // publicity.businessportal.gr / company / 128179601000",
-    "https: // publicity.businessportal.gr / company / 162341201000",
-    "https: // publicity.businessportal.gr / company / 223301000",
-    "https: // publicity.businessportal.gr / company / 171553501000",
-    "https: // publicity.businessportal.gr / company / 6145101000",
-    "https: // publicity.businessportal.gr / company / 8827501000",
-    "https: // publicity.businessportal.gr / company / 9190401000",
-    "https: // publicity.businessportal.gr / company / 178852001000",
-    "https: // publicity.businessportal.gr / company / 184171901000",
-    "https: // publicity.businessportal.gr / company / 27146840000",
-    "https: // publicity.businessportal.gr / company / 3367001000",
-    "https: // publicity.businessportal.gr / company / 5955701000",
-    "https: // publicity.businessportal.gr / company / 44986907000",
-    "https: // publicity.businessportal.gr / company / 5378101000",
-    "https: // publicity.businessportal.gr / company / 6922901000",
-    "https: // publicity.businessportal.gr / company / 184979901000",
-    "https: // publicity.businessportal.gr / company / 176302605000",
-    "https: // publicity.businessportal.gr / company / 121548307000",
-    "https: // publicity.businessportal.gr / company / 2741501000",
-    "https: // publicity.businessportal.gr / company / 7462701000",
-    "https: // publicity.businessportal.gr / company / 178155801000"
+    "https: // publicity.businessportal.gr / company / 000000002",
+    "https: // publicity.businessportal.gr / company / 000000001"
     ]
 companies_to_excel(company_list, "companies_persons.xlsx")
+
